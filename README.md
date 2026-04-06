@@ -2,8 +2,7 @@
 
 Computer Engineering & Computer Science student at **Northeastern University** (B.S., May 2028). I work at the intersection of hardware and software — from FPGA-based embedded systems to backend development.
 
-Currently a **Teaching Assistant** for Logic & Computation at Khoury College. Seeking a **Fall 2026 co-op** in embedded systems, robotics, AI, or software engineering.
-
+Currently a **Teaching Assistant** for Logic & Computation at Khoury College. 
 ---
 
 ### Technical Skills
